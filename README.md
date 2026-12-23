@@ -28,3 +28,4 @@ I am a **B.Sc. Statistics** graduate from the **University of Ibadan** and a **C
 ### 📫 Let's Connect
 - **LinkedIn:** [linkedin.com/in/spizzytheanalyst](https://www.linkedin.com/in/spizzytheanalyst)
 - **Email:** adedejimosopefoluwa@gmail.com
+- **Portfolio:** https://mosopefoluwaadedeji.vercel.app/
